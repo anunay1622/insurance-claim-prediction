@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_logistic_regression_claim",
+  "source_file": "Logistic Regression Model.sas",
+  "source_blob_sha": "b0c8f842b9476e0701c5ba2992c1a1d6d6126eb9",
+  "source_commit": "fb37c851753ac9d5be9d8d9cc6507824175c3c40",
+  "notes": "Full hackathon pipeline (import, missing-value check, outlier treatment, target recode, PROC FREQ, PROC CORR, PROC LOGISTIC, PROC PLM scoring) kept intact from the author's script. Two edits were required to make it runnable in a self-contained bundle: (1) the two FILENAME/PROC IMPORT steps reading '/folders/myfolders/Hackathon/{train,Test}.csv' (a SAS Studio path) were replaced with inline DATALINES built from a stratified 64-row sample of this repo's own train.csv (mixed REJECTED/CLOSED status plus rows that trip the script's own outlier thresholds) and a 15-row sample of Test.csv; (2) the PROC LOGISTIC step was missing a CLASS statement for its two character predictors (Txt_Policy_Year, Date_Claim_Intimation) -- real SAS 9.4 also rejects this ('... should be either numeric or specified in the CLASS statement'), so a `class Txt_Policy_Year Date_Claim_Intimation;` line was added; this is a fix to the author's own script, not a Jenner bug. Added a trailing PROC PRINT(obs=20) so the final scored predictions are visible in the listing -- the original script ended on a silent KEEP with no output. Sample data is real (anonymized) motor-insurance policy/claim attribute rows from this repo's train.csv/Test.csv -- no personally identifying fields (no names/addresses); confirmed safe to use directly."
+}
