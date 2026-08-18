@@ -1,0 +1,3101 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: trainData
+Observations:  64
+Variables:     30
+
+Variables (in creation order):
+
+  #  Variable                       Type    Len  Format  Label
+---  -----------------------------  ----  -----  ------  -----
+  1  Uniquekey                       Num      8          
+  2  Txt_Policy_Year                Char     32          
+  3  Boo_Endorsement                 Num      8          
+  4  Txt_Location_RTA               Char     32          
+  5  Txt_Policy_Code                 Num      8          
+  6  Txt_Class_Code                  Num      8          
+  7  Txt_Zone_Code                   Num      8          
+  8  Num_Vehicle_Age                 Num      8          
+  9  Txt_CC_PCC_GVW_Code             Num      8          
+ 10  Txt_Colour_Vehicle             Char     32          
+ 11  Num_IDV                         Num      8          
+ 12  Txt_Permit_Code                 Num      8          
+ 13  Txt_Nature_Goods_Code           Num      8          
+ 14  Txt_Road_Type_Code              Num      8          
+ 15  Txt_Vehicle_Driven_By_Code      Num      8          
+ 16  Txt_Driver_Exp_Code             Num      8          
+ 17  Txt_Claims_History_Code         Num      8          
+ 18  Txt_Driver_Qualification_Code   Num      8          
+ 19  Txt_Incurred_Claims_Code        Num      8          
+ 20  Boo_TPPD_Statutory_Cover_only   Num      8          
+ 21  Txt_Claim_Year                 Char     32          
+ 22  Date_Accident_Loss             Char     32          
+ 23  Txt_Place_Accident             Char     32          
+ 24  Date_Claim_Intimation          Char     32          
+ 25  Txt_TAC_NOL_Code                Num      8          
+ 26  Boo_OD_Total_Loss               Num      8          
+ 27  DRV_CLAIM_STATUS               Char     32          
+ 28  Boo_AntiTheft                   Num      8          
+ 29  Boo_NCB                         Num      8          
+ 30  Num_Net_OD_Premium              Num      8          
+
+-------------------------------------------------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable                        N Miss
+ --------------------------------------
+ Uniquekey                            0
+ Boo_Endorsement                      0
+ Txt_Policy_Code                      0
+ Txt_Class_Code                       0
+ Txt_Zone_Code                        0
+ Num_Vehicle_Age                      0
+ Txt_CC_PCC_GVW_Code                  0
+ Num_IDV                              0
+ Txt_Permit_Code                      0
+ Txt_Nature_Goods_Code                0
+ Txt_Road_Type_Code                   0
+ Txt_Vehicle_Driven_By_Code           0
+ Txt_Driver_Exp_Code                  0
+ Txt_Claims_History_Code              0
+ Txt_Driver_Qualification_Code        0
+ Txt_Incurred_Claims_Code             0
+ Boo_TPPD_Statutory_Cover_only        0
+ Txt_TAC_NOL_Code                     0
+ Boo_OD_Total_Loss                    0
+ Boo_AntiTheft                        0
+ Boo_NCB                              0
+ Num_Net_OD_Premium                   0
+ --------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable                        N Miss
+ --------------------------------------
+ Uniquekey                            0
+ Boo_Endorsement                      0
+ Txt_Policy_Code                      0
+ Txt_Class_Code                       0
+ Txt_Zone_Code                        0
+ Num_Vehicle_Age                      0
+ Txt_CC_PCC_GVW_Code                  0
+ Num_IDV                              0
+ Txt_Permit_Code                      0
+ Txt_Nature_Goods_Code                0
+ Txt_Road_Type_Code                   0
+ Txt_Vehicle_Driven_By_Code           0
+ Txt_Driver_Exp_Code                  0
+ Txt_Claims_History_Code              0
+ Txt_Driver_Qualification_Code        0
+ Txt_Incurred_Claims_Code             0
+ Boo_TPPD_Statutory_Cover_only        0
+ Txt_TAC_NOL_Code                     0
+ Boo_OD_Total_Loss                    0
+ Boo_AntiTheft                        0
+ Boo_NCB                              0
+ Num_Net_OD_Premium                   0
+ --------------------------------------
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  Uniquekey
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                    56041.484375    Sum Observations      3586655.000000
+Std Deviation           29813.875738    Variance              888867186.539435
+Skewness                   -0.197280    Kurtosis                   -1.121395
+Uncorrected SS        257000102893.000000    Corrected SS          55998632751.984375
+Coeff Variation            53.199654    Std Error Mean           3726.734467
+
+              Basic Statistical Measures               
+
+Location                Variability                    
+--------  ------------  -------------  ----------------
+Mean      56041.484375  Std Deviation      29813.875738
+Median    58794.000000  Variance       888867186.539435
+Mode                 .  Range              97173.000000
+
+Quantiles (Definition 5)
+
+Quantile        Estimate
+----------  ------------
+0% Min       2243.000000
+1%           2243.000000
+5%           7242.000000
+10%         14640.000000
+25% Q1      28994.500000
+50% Median  58794.000000
+75% Q3      78834.500000
+90%         98525.000000
+95%         98809.000000
+99%         99416.000000
+100% Max    99416.000000
+
+             Extreme Observations             
+
+        Lowest                 Highest
+       Value       Obs         Value       Obs
+------------  --------  ------------  --------
+ 2243.000000        24  98677.000000        52
+ 3384.000000        33  98809.000000        29
+ 4200.000000        13  98856.000000        50
+ 7242.000000         5  99228.000000        57
+10036.000000        48  99416.000000        11
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  15.03769    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  Boo_Endorsement
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        0.312500    Sum Observations           20.000000
+Std Deviation               0.467177    Variance                    0.218254
+Skewness                    0.828588    Kurtosis                   -1.356858
+Uncorrected SS             20.000000    Corrected SS               13.750000
+Coeff Variation           149.496509    Std Error Mean              0.058397
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.312500  Std Deviation  0.467177
+Median    0.000000  Variance       0.218254
+Mode      0.000000  Range          1.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.000000
+1%          0.000000
+5%          0.000000
+10%         0.000000
+25% Q1      0.000000
+50% Median  0.000000
+75% Q3      1.000000
+90%         1.000000
+95%         1.000000
+99%         1.000000
+100% Max    1.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.000000         1  1.000000        52
+0.000000         3  1.000000        57
+0.000000         4  1.000000        60
+0.000000         5  1.000000        61
+0.000000         6  1.000000        62
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  5.351296    Pr > |t|    <.0001
+                                    Sign           M        10    Pr >= |M|   <.0001
+                                    Signed Rank    S       105    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  Txt_Policy_Code
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        2.000000    Sum Observations          128.000000
+Std Deviation               0.000000    Variance                    0.000000
+Skewness                           .    Kurtosis                           .
+Uncorrected SS            256.000000    Corrected SS                0.000000
+Coeff Variation             0.000000    Std Error Mean              0.000000
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      2.000000  Std Deviation  0.000000
+Median    2.000000  Variance       0.000000
+Mode      2.000000  Range          0.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      2.000000
+1%          2.000000
+5%          2.000000
+10%         2.000000
+25% Q1      2.000000
+50% Median  2.000000
+75% Q3      2.000000
+90%         2.000000
+95%         2.000000
+99%         2.000000
+100% Max    2.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+2.000000         1  2.000000        60
+2.000000         2  2.000000        61
+2.000000         3  2.000000        62
+2.000000         4  2.000000        63
+2.000000         5  2.000000        64
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t         .    Pr > |t|         .
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  Txt_Class_Code
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                       12.875000    Sum Observations          824.000000
+Std Deviation               2.897728    Variance                    8.396825
+Skewness                    1.554551    Kurtosis                    1.704852
+Uncorrected SS          11138.000000    Corrected SS              529.000000
+Coeff Variation            22.506622    Std Error Mean              0.362216
+
+         Basic Statistical Measures          
+
+Location             Variability             
+--------  ---------  -------------  ---------
+Mean      12.875000  Std Deviation   2.897728
+Median    11.000000  Variance        8.396825
+Mode      11.000000  Range          11.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      11.000000
+1%          11.000000
+5%          11.000000
+10%         11.000000
+25% Q1      11.000000
+50% Median  11.000000
+75% Q3      14.000000
+90%         17.000000
+95%         19.000000
+99%         22.000000
+100% Max    22.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+11.000000         2  17.000000        52
+11.000000         3  19.000000        37
+11.000000         4  21.000000        35
+11.000000         5  21.000000        56
+11.000000         6  22.000000        49
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  35.54509    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                Variable:  Txt_Zone_Code
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                       36.140625    Sum Observations         2313.000000
+Std Deviation               1.295501    Variance                    1.678323
+Skewness                    1.629374    Kurtosis                    1.741019
+Uncorrected SS          83699.000000    Corrected SS              105.734375
+Coeff Variation             3.584612    Std Error Mean              0.161938
+
+         Basic Statistical Measures         
+
+Location             Variability            
+--------  ---------  -------------  --------
+Mean      36.140625  Std Deviation  1.295501
+Median    36.000000  Variance       1.678323
+Mode      36.000000  Range          5.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      35.000000
+1%          35.000000
+5%          35.000000
+10%         35.000000
+25% Q1      35.000000
+50% Median  36.000000
+75% Q3      36.000000
+90%         39.000000
+95%         39.000000
+99%         40.000000
+100% Max    40.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+35.000000         3  39.000000        44
+35.000000         4  39.000000        47
+35.000000         9  39.000000        49
+35.000000        12  39.000000        52
+35.000000        13  40.000000        38
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  223.1762    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  Num_Vehicle_Age
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        2.390625    Sum Observations          153.000000
+Std Deviation               2.848654    Variance                    8.114831
+Skewness                    1.550930    Kurtosis                    2.668952
+Uncorrected SS            877.000000    Corrected SS              511.234375
+Coeff Variation           119.159396    Std Error Mean              0.356082
+
+         Basic Statistical Measures         
+
+Location            Variability             
+--------  --------  -------------  ---------
+Mean      2.390625  Std Deviation   2.848654
+Median    2.000000  Variance        8.114831
+Mode      0.000000  Range          13.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min       0.000000
+1%           0.000000
+5%           0.000000
+10%          0.000000
+25% Q1       0.000000
+50% Median   2.000000
+75% Q3       4.000000
+90%          6.000000
+95%          7.000000
+99%         13.000000
+100% Max    13.000000
+
+         Extreme Observations          
+
+      Lowest              Highest
+   Value       Obs      Value       Obs
+--------  --------  ---------  --------
+0.000000         1   7.000000         4
+0.000000        10   7.000000        23
+0.000000        12  10.000000         9
+0.000000        14  10.000000        55
+0.000000        16  13.000000        47
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  6.713696    Pr > |t|    <.0001
+                                    Sign           M        20    Pr >= |M|   <.0001
+                                    Signed Rank    S       410    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                             Variable:  Txt_CC_PCC_GVW_Code
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                       51.421875    Sum Observations         3291.000000
+Std Deviation               3.745070    Variance                   14.025546
+Skewness                    1.424894    Kurtosis                    2.221072
+Uncorrected SS         170113.000000    Corrected SS              883.609375
+Coeff Variation             7.283028    Std Error Mean              0.468134
+
+         Basic Statistical Measures          
+
+Location             Variability             
+--------  ---------  -------------  ---------
+Mean      51.421875  Std Deviation   3.745070
+Median    51.000000  Variance       14.025546
+Mode      51.000000  Range          16.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      47.000000
+1%          47.000000
+5%          47.000000
+10%         47.000000
+25% Q1      50.000000
+50% Median  51.000000
+75% Q3      52.000000
+90%         58.000000
+95%         60.000000
+99%         63.000000
+100% Max    63.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+47.000000         1  59.000000        34
+47.000000         9  60.000000        44
+47.000000        10  60.000000        47
+47.000000        12  63.000000        37
+47.000000        14  63.000000        52
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  109.8444    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  Num_IDV
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                   470941.875000    Sum Observations      30140280.000000
+Std Deviation          760500.468656    Variance              578360962825.412720
+Skewness                    4.137827    Kurtosis                   18.669591
+Uncorrected SS        50631060634226.000000    Corrected SS          36436740658001.000000
+Coeff Variation           161.484996    Std Error Mean          95062.558582
+
+                Basic Statistical Measures                 
+
+Location                 Variability                       
+--------  -------------  -------------  -------------------
+Mean      470941.875000  Std Deviation        760500.468656
+Median    307097.000000  Variance       578360962825.412720
+Mode      600000.000000  Range               4537750.000000
+
+ Quantiles (Definition 5) 
+
+Quantile          Estimate
+----------  --------------
+0% Min        13471.000000
+1%            13471.000000
+5%            24600.000000
+10%           38800.000000
+25% Q1       125425.000000
+50% Median   307097.000000
+75% Q3       481355.500000
+90%          881001.000000
+95%          999825.000000
+99%         4551221.000000
+100% Max    4551221.000000
+
+              Extreme Observations              
+
+        Lowest                  Highest
+       Value       Obs           Value       Obs
+------------  --------  --------------  --------
+13471.000000         9   976600.000000        34
+15375.000000        50   999825.000000        51
+24500.000000         1  2278067.000000        46
+24600.000000        54  3843225.000000        53
+32486.000000        64  4551221.000000        36
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  4.954021    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  Txt_Permit_Code
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        1.531250    Sum Observations           98.000000
+Std Deviation               1.023048    Variance                    1.046627
+Skewness                    1.887038    Kurtosis                    2.481128
+Uncorrected SS            216.000000    Corrected SS               65.937500
+Coeff Variation            66.811291    Std Error Mean              0.127881
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      1.531250  Std Deviation  1.023048
+Median    1.000000  Variance       1.046627
+Mode      1.000000  Range          4.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      1.000000
+1%          1.000000
+5%          1.000000
+10%         1.000000
+25% Q1      1.000000
+50% Median  1.000000
+75% Q3      2.000000
+90%         3.000000
+95%         4.000000
+99%         5.000000
+100% Max    5.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+1.000000         2  4.000000        20
+1.000000         3  4.000000        26
+1.000000         4  4.000000        34
+1.000000         5  4.000000        38
+1.000000         6  5.000000        39
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  11.97402    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                            Variable:  Txt_Nature_Goods_Code
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        1.875000    Sum Observations          120.000000
+Std Deviation               0.333333    Variance                    0.111111
+Skewness                   -2.322581    Kurtosis                    3.502909
+Uncorrected SS            232.000000    Corrected SS                7.000000
+Coeff Variation            17.777778    Std Error Mean              0.041667
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      1.875000  Std Deviation  0.333333
+Median    2.000000  Variance       0.111111
+Mode      2.000000  Range          1.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      1.000000
+1%          1.000000
+5%          1.000000
+10%         1.000000
+25% Q1      2.000000
+50% Median  2.000000
+75% Q3      2.000000
+90%         2.000000
+95%         2.000000
+99%         2.000000
+100% Max    2.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+1.000000         7  2.000000        60
+1.000000        26  2.000000        61
+1.000000        35  2.000000        62
+1.000000        44  2.000000        63
+1.000000        45  2.000000        64
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t        45    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                             Variable:  Txt_Road_Type_Code
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        3.640625    Sum Observations          233.000000
+Std Deviation               1.074483    Variance                    1.154514
+Skewness                    0.057948    Kurtosis                   -1.027932
+Uncorrected SS            921.000000    Corrected SS               72.734375
+Coeff Variation            29.513698    Std Error Mean              0.134310
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      3.640625  Std Deviation  1.074483
+Median    3.000000  Variance       1.154514
+Mode      3.000000  Range          4.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      1.000000
+1%          1.000000
+5%          2.000000
+10%         3.000000
+25% Q1      3.000000
+50% Median  3.000000
+75% Q3      5.000000
+90%         5.000000
+95%         5.000000
+99%         5.000000
+100% Max    5.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+1.000000        39  5.000000        52
+2.000000         1  5.000000        56
+2.000000        26  5.000000        57
+2.000000        34  5.000000        60
+2.000000        38  5.000000        61
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  27.10606    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                         Variable:  Txt_Vehicle_Driven_By_Code
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        1.578125    Sum Observations          101.000000
+Std Deviation               0.497763    Variance                    0.247768
+Skewness                   -0.324030    Kurtosis                   -1.957189
+Uncorrected SS            175.000000    Corrected SS               15.609375
+Coeff Variation            31.541408    Std Error Mean              0.062220
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      1.578125  Std Deviation  0.497763
+Median    2.000000  Variance       0.247768
+Mode      2.000000  Range          1.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      1.000000
+1%          1.000000
+5%          1.000000
+10%         1.000000
+25% Q1      1.000000
+50% Median  2.000000
+75% Q3      2.000000
+90%         2.000000
+95%         2.000000
+99%         2.000000
+100% Max    2.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+1.000000         1  2.000000        57
+1.000000         4  2.000000        59
+1.000000         5  2.000000        60
+1.000000         9  2.000000        61
+1.000000        10  2.000000        62
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  25.36348    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                             Variable:  Txt_Driver_Exp_Code
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        3.765625    Sum Observations          241.000000
+Std Deviation               2.194815    Variance                    4.817212
+Skewness                   -0.277073    Kurtosis                   -1.737488
+Uncorrected SS           1211.000000    Corrected SS              303.484375
+Coeff Variation            58.285540    Std Error Mean              0.274352
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      3.765625  Std Deviation  2.194815
+Median    4.500000  Variance       4.817212
+Mode      6.000000  Range          5.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      1.000000
+1%          1.000000
+5%          1.000000
+10%         1.000000
+25% Q1      1.000000
+50% Median  4.500000
+75% Q3      6.000000
+90%         6.000000
+95%         6.000000
+99%         6.000000
+100% Max    6.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+1.000000         3  6.000000        49
+1.000000         6  6.000000        55
+1.000000         9  6.000000        56
+1.000000        11  6.000000        60
+1.000000        13  6.000000        63
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  13.72553    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                           Variable:  Txt_Claims_History_Code
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        2.796875    Sum Observations          179.000000
+Std Deviation               1.575403    Variance                    2.481895
+Skewness                    0.598488    Kurtosis                   -0.710101
+Uncorrected SS            657.000000    Corrected SS              156.359375
+Coeff Variation            56.327261    Std Error Mean              0.196925
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      2.796875  Std Deviation  1.575403
+Median    2.000000  Variance       2.481895
+Mode      2.000000  Range          5.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      1.000000
+1%          1.000000
+5%          1.000000
+10%         1.000000
+25% Q1      1.500000
+50% Median  2.000000
+75% Q3      4.000000
+90%         5.000000
+95%         6.000000
+99%         6.000000
+100% Max    6.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+1.000000         8  6.000000        32
+1.000000        12  6.000000        34
+1.000000        13  6.000000        40
+1.000000        15  6.000000        41
+1.000000        18  6.000000        51
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  14.20271    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                        Variable:  Txt_Driver_Qualification_Code
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        2.359375    Sum Observations          151.000000
+Std Deviation               1.200095    Variance                    1.440228
+Skewness                    0.172595    Kurtosis                   -1.520021
+Uncorrected SS            447.000000    Corrected SS               90.734375
+Coeff Variation            50.864957    Std Error Mean              0.150012
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      2.359375  Std Deviation  1.200095
+Median    2.000000  Variance       1.440228
+Mode      1.000000  Range          3.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      1.000000
+1%          1.000000
+5%          1.000000
+10%         1.000000
+25% Q1      1.000000
+50% Median  2.000000
+75% Q3      3.500000
+90%         4.000000
+95%         4.000000
+99%         4.000000
+100% Max    4.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+1.000000         3  4.000000        49
+1.000000         6  4.000000        52
+1.000000         9  4.000000        56
+1.000000        10  4.000000        60
+1.000000        13  4.000000        61
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  15.72792    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                          Variable:  Txt_Incurred_Claims_Code
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        4.234375    Sum Observations          271.000000
+Std Deviation               2.753020    Variance                    7.579117
+Skewness                    0.185673    Kurtosis                   -1.297384
+Uncorrected SS           1625.000000    Corrected SS              477.484375
+Coeff Variation            65.015962    Std Error Mean              0.344127
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      4.234375  Std Deviation  2.753020
+Median    4.500000  Variance       7.579117
+Mode      1.000000  Range          8.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      1.000000
+1%          1.000000
+5%          1.000000
+10%         1.000000
+25% Q1      1.000000
+50% Median  4.500000
+75% Q3      6.000000
+90%         8.000000
+95%         9.000000
+99%         9.000000
+100% Max    9.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+1.000000         5  9.000000         6
+1.000000         7  9.000000         8
+1.000000        12  9.000000         9
+1.000000        13  9.000000        26
+1.000000        15  9.000000        27
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  12.30467    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                        Variable:  Boo_TPPD_Statutory_Cover_only
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        0.000000    Sum Observations            0.000000
+Std Deviation               0.000000    Variance                    0.000000
+Skewness                           .    Kurtosis                           .
+Uncorrected SS              0.000000    Corrected SS                0.000000
+Coeff Variation                    .    Std Error Mean              0.000000
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.000000  Std Deviation  0.000000
+Median    0.000000  Variance       0.000000
+Mode      0.000000  Range          0.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.000000
+1%          0.000000
+5%          0.000000
+10%         0.000000
+25% Q1      0.000000
+50% Median  0.000000
+75% Q3      0.000000
+90%         0.000000
+95%         0.000000
+99%         0.000000
+100% Max    0.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.000000         1  0.000000        60
+0.000000         2  0.000000        61
+0.000000         3  0.000000        62
+0.000000         4  0.000000        63
+0.000000         5  0.000000        64
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t         .    Pr > |t|         .
+                                    Sign           M         0    Pr >= |M|        .
+                                    Signed Rank    S         0    Pr >= |S|        .
+
+
+                                                The UNIVARIATE Procedure
+                                              Variable:  Txt_TAC_NOL_Code
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                       18.296875    Sum Observations         1171.000000
+Std Deviation              23.389510    Variance                  547.069196
+Skewness                    1.187950    Kurtosis                   -0.596600
+Uncorrected SS          55891.000000    Corrected SS            34465.359375
+Coeff Variation           127.833362    Std Error Mean              2.923689
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      18.296875  Std Deviation   23.389510
+Median     5.000000  Variance       547.069196
+Mode       5.000000  Range           58.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min       1.000000
+1%           1.000000
+5%           5.000000
+10%          5.000000
+25% Q1       5.000000
+50% Median   5.000000
+75% Q3      27.500000
+90%         59.000000
+95%         59.000000
+99%         59.000000
+100% Max    59.000000
+
+         Extreme Observations          
+
+      Lowest              Highest
+   Value       Obs      Value       Obs
+--------  --------  ---------  --------
+1.000000        38  59.000000        53
+5.000000         1  59.000000        55
+5.000000         2  59.000000        62
+5.000000         3  59.000000        63
+5.000000         6  59.000000        64
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  6.258147    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                              Variable:  Boo_OD_Total_Loss
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        0.109375    Sum Observations            7.000000
+Std Deviation               0.314576    Variance                    0.098958
+Skewness                    2.563611    Kurtosis                    4.718640
+Uncorrected SS              7.000000    Corrected SS                6.234375
+Coeff Variation           287.612740    Std Error Mean              0.039322
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.109375  Std Deviation  0.314576
+Median    0.000000  Variance       0.098958
+Mode      0.000000  Range          1.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.000000
+1%          0.000000
+5%          0.000000
+10%         0.000000
+25% Q1      0.000000
+50% Median  0.000000
+75% Q3      0.000000
+90%         1.000000
+95%         1.000000
+99%         1.000000
+100% Max    1.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.000000         2  1.000000        10
+0.000000         3  1.000000        17
+0.000000         4  1.000000        33
+0.000000         5  1.000000        50
+0.000000         6  1.000000        58
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  2.781518    Pr > |t|    0.0071
+                                    Sign           M       3.5    Pr >= |M|   0.0156
+                                    Signed Rank    S        14    Pr >= |S|   0.0156
+
+
+                                                The UNIVARIATE Procedure
+                                                Variable:  Boo_AntiTheft
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        0.218750    Sum Observations           14.000000
+Std Deviation               0.416667    Variance                    0.173611
+Skewness                    1.393548    Kurtosis                   -0.060920
+Uncorrected SS             14.000000    Corrected SS               10.937500
+Coeff Variation           190.476190    Std Error Mean              0.052083
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.218750  Std Deviation  0.416667
+Median    0.000000  Variance       0.173611
+Mode      0.000000  Range          1.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.000000
+1%          0.000000
+5%          0.000000
+10%         0.000000
+25% Q1      0.000000
+50% Median  0.000000
+75% Q3      0.000000
+90%         1.000000
+95%         1.000000
+99%         1.000000
+100% Max    1.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.000000         1  1.000000        52
+0.000000         3  1.000000        57
+0.000000         4  1.000000        60
+0.000000         5  1.000000        61
+0.000000         6  1.000000        62
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t       4.2    Pr > |t|    <.0001
+                                    Sign           M         7    Pr >= |M|   0.0001
+                                    Signed Rank    S      52.5    Pr >= |S|   0.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  Boo_NCB
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        0.250000    Sum Observations           16.000000
+Std Deviation               0.436436    Variance                    0.190476
+Skewness                    1.182600    Kurtosis                   -0.621893
+Uncorrected SS             16.000000    Corrected SS               12.000000
+Coeff Variation           174.574312    Std Error Mean              0.054554
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.250000  Std Deviation  0.436436
+Median    0.000000  Variance       0.190476
+Mode      0.000000  Range          1.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.000000
+1%          0.000000
+5%          0.000000
+10%         0.000000
+25% Q1      0.000000
+50% Median  0.000000
+75% Q3      0.500000
+90%         1.000000
+95%         1.000000
+99%         1.000000
+100% Max    1.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.000000         1  1.000000        49
+0.000000         2  1.000000        55
+0.000000         3  1.000000        59
+0.000000         4  1.000000        62
+0.000000         5  1.000000        64
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  4.582576    Pr > |t|    <.0001
+                                    Sign           M         8    Pr >= |M|   <.0001
+                                    Signed Rank    S        68    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                             Variable:  Num_Net_OD_Premium
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                     7282.109375    Sum Observations       466055.000000
+Std Deviation            7934.352876    Variance              62953955.559276
+Skewness                    1.766221    Kurtosis                    2.843110
+Uncorrected SS        7359962685.000000    Corrected SS          3966099200.234375
+Coeff Variation           108.956794    Std Error Mean            991.794109
+
+             Basic Statistical Measures              
+
+Location               Variability                   
+--------  -----------  -------------  ---------------
+Mean      7282.109375  Std Deviation      7934.352876
+Median    4789.500000  Variance       62953955.559276
+Mode       306.000000  Range             31789.000000
+
+     NOTE: The mode displayed is the smallest of 2 modes with a count of 3.
+
+Quantiles (Definition 5)
+
+Quantile        Estimate
+----------  ------------
+0% Min         79.000000
+1%             79.000000
+5%            240.000000
+10%           306.000000
+25% Q1       1737.500000
+50% Median   4789.500000
+75% Q3       8593.000000
+90%         19197.000000
+95%         25952.000000
+99%         31868.000000
+100% Max    31868.000000
+
+            Extreme Observations            
+
+       Lowest                Highest
+     Value       Obs         Value       Obs
+----------  --------  ------------  --------
+ 79.000000        58  20556.000000        36
+140.000000        12  25952.000000        51
+217.000000        50  31868.000000         6
+240.000000        14  31868.000000        11
+287.000000        40  31868.000000        57
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   7.34236    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  Uniquekey
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                    56041.484375    Sum Observations      3586655.000000
+Std Deviation           29813.875738    Variance              888867186.539435
+Skewness                   -0.197280    Kurtosis                   -1.121395
+Uncorrected SS        257000102893.000000    Corrected SS          55998632751.984375
+Coeff Variation            53.199654    Std Error Mean           3726.734467
+
+              Basic Statistical Measures               
+
+Location                Variability                    
+--------  ------------  -------------  ----------------
+Mean      56041.484375  Std Deviation      29813.875738
+Median    58794.000000  Variance       888867186.539435
+Mode                 .  Range              97173.000000
+
+Quantiles (Definition 5)
+
+Quantile        Estimate
+----------  ------------
+0% Min       2243.000000
+1%           2243.000000
+5%           7242.000000
+10%         14640.000000
+25% Q1      28994.500000
+50% Median  58794.000000
+75% Q3      78834.500000
+90%         98525.000000
+95%         98809.000000
+99%         99416.000000
+100% Max    99416.000000
+
+             Extreme Observations             
+
+        Lowest                 Highest
+       Value       Obs         Value       Obs
+------------  --------  ------------  --------
+ 2243.000000        24  98677.000000        52
+ 3384.000000        33  98809.000000        29
+ 4200.000000        13  98856.000000        50
+ 7242.000000         5  99228.000000        57
+10036.000000        48  99416.000000        11
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  15.03769    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  Boo_Endorsement
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        0.312500    Sum Observations           20.000000
+Std Deviation               0.467177    Variance                    0.218254
+Skewness                    0.828588    Kurtosis                   -1.356858
+Uncorrected SS             20.000000    Corrected SS               13.750000
+Coeff Variation           149.496509    Std Error Mean              0.058397
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.312500  Std Deviation  0.467177
+Median    0.000000  Variance       0.218254
+Mode      0.000000  Range          1.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.000000
+1%          0.000000
+5%          0.000000
+10%         0.000000
+25% Q1      0.000000
+50% Median  0.000000
+75% Q3      1.000000
+90%         1.000000
+95%         1.000000
+99%         1.000000
+100% Max    1.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.000000         1  1.000000        52
+0.000000         3  1.000000        57
+0.000000         4  1.000000        60
+0.000000         5  1.000000        61
+0.000000         6  1.000000        62
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  5.351296    Pr > |t|    <.0001
+                                    Sign           M        10    Pr >= |M|   <.0001
+                                    Signed Rank    S       105    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  Txt_Policy_Code
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        2.000000    Sum Observations          128.000000
+Std Deviation               0.000000    Variance                    0.000000
+Skewness                           .    Kurtosis                           .
+Uncorrected SS            256.000000    Corrected SS                0.000000
+Coeff Variation             0.000000    Std Error Mean              0.000000
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      2.000000  Std Deviation  0.000000
+Median    2.000000  Variance       0.000000
+Mode      2.000000  Range          0.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      2.000000
+1%          2.000000
+5%          2.000000
+10%         2.000000
+25% Q1      2.000000
+50% Median  2.000000
+75% Q3      2.000000
+90%         2.000000
+95%         2.000000
+99%         2.000000
+100% Max    2.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+2.000000         1  2.000000        60
+2.000000         2  2.000000        61
+2.000000         3  2.000000        62
+2.000000         4  2.000000        63
+2.000000         5  2.000000        64
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t         .    Pr > |t|         .
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  Txt_Class_Code
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                       12.875000    Sum Observations          824.000000
+Std Deviation               2.897728    Variance                    8.396825
+Skewness                    1.554551    Kurtosis                    1.704852
+Uncorrected SS          11138.000000    Corrected SS              529.000000
+Coeff Variation            22.506622    Std Error Mean              0.362216
+
+         Basic Statistical Measures          
+
+Location             Variability             
+--------  ---------  -------------  ---------
+Mean      12.875000  Std Deviation   2.897728
+Median    11.000000  Variance        8.396825
+Mode      11.000000  Range          11.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      11.000000
+1%          11.000000
+5%          11.000000
+10%         11.000000
+25% Q1      11.000000
+50% Median  11.000000
+75% Q3      14.000000
+90%         17.000000
+95%         19.000000
+99%         22.000000
+100% Max    22.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+11.000000         2  17.000000        52
+11.000000         3  19.000000        37
+11.000000         4  21.000000        35
+11.000000         5  21.000000        56
+11.000000         6  22.000000        49
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  35.54509    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                Variable:  Txt_Zone_Code
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                       36.140625    Sum Observations         2313.000000
+Std Deviation               1.295501    Variance                    1.678323
+Skewness                    1.629374    Kurtosis                    1.741019
+Uncorrected SS          83699.000000    Corrected SS              105.734375
+Coeff Variation             3.584612    Std Error Mean              0.161938
+
+         Basic Statistical Measures         
+
+Location             Variability            
+--------  ---------  -------------  --------
+Mean      36.140625  Std Deviation  1.295501
+Median    36.000000  Variance       1.678323
+Mode      36.000000  Range          5.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      35.000000
+1%          35.000000
+5%          35.000000
+10%         35.000000
+25% Q1      35.000000
+50% Median  36.000000
+75% Q3      36.000000
+90%         39.000000
+95%         39.000000
+99%         40.000000
+100% Max    40.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+35.000000         3  39.000000        44
+35.000000         4  39.000000        47
+35.000000         9  39.000000        49
+35.000000        12  39.000000        52
+35.000000        13  40.000000        38
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  223.1762    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  Num_Vehicle_Age
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        2.375000    Sum Observations          152.000000
+Std Deviation               2.791711    Variance                    7.793651
+Skewness                    1.434037    Kurtosis                    2.001489
+Uncorrected SS            852.000000    Corrected SS              491.000000
+Coeff Variation           117.545730    Std Error Mean              0.348964
+
+         Basic Statistical Measures         
+
+Location            Variability             
+--------  --------  -------------  ---------
+Mean      2.375000  Std Deviation   2.791711
+Median    2.000000  Variance        7.793651
+Mode      0.000000  Range          12.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min       0.000000
+1%           0.000000
+5%           0.000000
+10%          0.000000
+25% Q1       0.000000
+50% Median   2.000000
+75% Q3       4.000000
+90%          6.000000
+95%          7.000000
+99%         12.000000
+100% Max    12.000000
+
+         Extreme Observations          
+
+      Lowest              Highest
+   Value       Obs      Value       Obs
+--------  --------  ---------  --------
+0.000000         1   7.000000         4
+0.000000        10   7.000000        23
+0.000000        12  10.000000         9
+0.000000        14  10.000000        55
+0.000000        16  12.000000        47
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  6.805862    Pr > |t|    <.0001
+                                    Sign           M        20    Pr >= |M|   <.0001
+                                    Signed Rank    S       410    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                             Variable:  Txt_CC_PCC_GVW_Code
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                       51.421875    Sum Observations         3291.000000
+Std Deviation               3.745070    Variance                   14.025546
+Skewness                    1.424894    Kurtosis                    2.221072
+Uncorrected SS         170113.000000    Corrected SS              883.609375
+Coeff Variation             7.283028    Std Error Mean              0.468134
+
+         Basic Statistical Measures          
+
+Location             Variability             
+--------  ---------  -------------  ---------
+Mean      51.421875  Std Deviation   3.745070
+Median    51.000000  Variance       14.025546
+Mode      51.000000  Range          16.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      47.000000
+1%          47.000000
+5%          47.000000
+10%         47.000000
+25% Q1      50.000000
+50% Median  51.000000
+75% Q3      52.000000
+90%         58.000000
+95%         60.000000
+99%         63.000000
+100% Max    63.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+47.000000         1  59.000000        34
+47.000000         9  60.000000        44
+47.000000        10  60.000000        47
+47.000000        12  63.000000        37
+47.000000        14  63.000000        52
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  109.8444    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  Num_IDV
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                   405483.140625    Sum Observations      25950921.000000
+Std Deviation          461737.807457    Variance              213201802835.138519
+Skewness                    2.664254    Kurtosis                    8.026162
+Uncorrected SS        23954374527805.000000    Corrected SS          13431713578613.726562
+Coeff Variation           113.873491    Std Error Mean          57717.225932
+
+                Basic Statistical Measures                 
+
+Location                 Variability                       
+--------  -------------  -------------  -------------------
+Mean      405483.140625  Std Deviation        461737.807457
+Median    307097.000000  Variance       213201802835.138519
+Mode      600000.000000  Range               2144000.000000
+
+     NOTE: The mode displayed is the smallest of 2 modes with a count of 3.
+
+ Quantiles (Definition 5) 
+
+Quantile          Estimate
+----------  --------------
+0% Min        16000.000000
+1%            16000.000000
+5%            24600.000000
+10%           38800.000000
+25% Q1       125425.000000
+50% Median   307097.000000
+75% Q3       481355.500000
+90%          881001.000000
+95%          999825.000000
+99%         2160000.000000
+100% Max    2160000.000000
+
+              Extreme Observations              
+
+        Lowest                  Highest
+       Value       Obs           Value       Obs
+------------  --------  --------------  --------
+16000.000000         9   976600.000000        34
+16000.000000        50   999825.000000        51
+24500.000000         1  2160000.000000        36
+24600.000000        54  2160000.000000        46
+32486.000000        64  2160000.000000        53
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   7.02534    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  Txt_Permit_Code
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        1.531250    Sum Observations           98.000000
+Std Deviation               1.023048    Variance                    1.046627
+Skewness                    1.887038    Kurtosis                    2.481128
+Uncorrected SS            216.000000    Corrected SS               65.937500
+Coeff Variation            66.811291    Std Error Mean              0.127881
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      1.531250  Std Deviation  1.023048
+Median    1.000000  Variance       1.046627
+Mode      1.000000  Range          4.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      1.000000
+1%          1.000000
+5%          1.000000
+10%         1.000000
+25% Q1      1.000000
+50% Median  1.000000
+75% Q3      2.000000
+90%         3.000000
+95%         4.000000
+99%         5.000000
+100% Max    5.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+1.000000         2  4.000000        20
+1.000000         3  4.000000        26
+1.000000         4  4.000000        34
+1.000000         5  4.000000        38
+1.000000         6  5.000000        39
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  11.97402    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                            Variable:  Txt_Nature_Goods_Code
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        1.875000    Sum Observations          120.000000
+Std Deviation               0.333333    Variance                    0.111111
+Skewness                   -2.322581    Kurtosis                    3.502909
+Uncorrected SS            232.000000    Corrected SS                7.000000
+Coeff Variation            17.777778    Std Error Mean              0.041667
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      1.875000  Std Deviation  0.333333
+Median    2.000000  Variance       0.111111
+Mode      2.000000  Range          1.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      1.000000
+1%          1.000000
+5%          1.000000
+10%         1.000000
+25% Q1      2.000000
+50% Median  2.000000
+75% Q3      2.000000
+90%         2.000000
+95%         2.000000
+99%         2.000000
+100% Max    2.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+1.000000         7  2.000000        60
+1.000000        26  2.000000        61
+1.000000        35  2.000000        62
+1.000000        44  2.000000        63
+1.000000        45  2.000000        64
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t        45    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                             Variable:  Txt_Road_Type_Code
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        3.640625    Sum Observations          233.000000
+Std Deviation               1.074483    Variance                    1.154514
+Skewness                    0.057948    Kurtosis                   -1.027932
+Uncorrected SS            921.000000    Corrected SS               72.734375
+Coeff Variation            29.513698    Std Error Mean              0.134310
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      3.640625  Std Deviation  1.074483
+Median    3.000000  Variance       1.154514
+Mode      3.000000  Range          4.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      1.000000
+1%          1.000000
+5%          2.000000
+10%         3.000000
+25% Q1      3.000000
+50% Median  3.000000
+75% Q3      5.000000
+90%         5.000000
+95%         5.000000
+99%         5.000000
+100% Max    5.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+1.000000        39  5.000000        52
+2.000000         1  5.000000        56
+2.000000        26  5.000000        57
+2.000000        34  5.000000        60
+2.000000        38  5.000000        61
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  27.10606    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                         Variable:  Txt_Vehicle_Driven_By_Code
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        1.578125    Sum Observations          101.000000
+Std Deviation               0.497763    Variance                    0.247768
+Skewness                   -0.324030    Kurtosis                   -1.957189
+Uncorrected SS            175.000000    Corrected SS               15.609375
+Coeff Variation            31.541408    Std Error Mean              0.062220
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      1.578125  Std Deviation  0.497763
+Median    2.000000  Variance       0.247768
+Mode      2.000000  Range          1.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      1.000000
+1%          1.000000
+5%          1.000000
+10%         1.000000
+25% Q1      1.000000
+50% Median  2.000000
+75% Q3      2.000000
+90%         2.000000
+95%         2.000000
+99%         2.000000
+100% Max    2.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+1.000000         1  2.000000        57
+1.000000         4  2.000000        59
+1.000000         5  2.000000        60
+1.000000         9  2.000000        61
+1.000000        10  2.000000        62
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  25.36348    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                             Variable:  Txt_Driver_Exp_Code
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        3.765625    Sum Observations          241.000000
+Std Deviation               2.194815    Variance                    4.817212
+Skewness                   -0.277073    Kurtosis                   -1.737488
+Uncorrected SS           1211.000000    Corrected SS              303.484375
+Coeff Variation            58.285540    Std Error Mean              0.274352
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      3.765625  Std Deviation  2.194815
+Median    4.500000  Variance       4.817212
+Mode      6.000000  Range          5.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      1.000000
+1%          1.000000
+5%          1.000000
+10%         1.000000
+25% Q1      1.000000
+50% Median  4.500000
+75% Q3      6.000000
+90%         6.000000
+95%         6.000000
+99%         6.000000
+100% Max    6.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+1.000000         3  6.000000        49
+1.000000         6  6.000000        55
+1.000000         9  6.000000        56
+1.000000        11  6.000000        60
+1.000000        13  6.000000        63
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  13.72553    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                           Variable:  Txt_Claims_History_Code
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        2.796875    Sum Observations          179.000000
+Std Deviation               1.575403    Variance                    2.481895
+Skewness                    0.598488    Kurtosis                   -0.710101
+Uncorrected SS            657.000000    Corrected SS              156.359375
+Coeff Variation            56.327261    Std Error Mean              0.196925
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      2.796875  Std Deviation  1.575403
+Median    2.000000  Variance       2.481895
+Mode      2.000000  Range          5.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      1.000000
+1%          1.000000
+5%          1.000000
+10%         1.000000
+25% Q1      1.500000
+50% Median  2.000000
+75% Q3      4.000000
+90%         5.000000
+95%         6.000000
+99%         6.000000
+100% Max    6.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+1.000000         8  6.000000        32
+1.000000        12  6.000000        34
+1.000000        13  6.000000        40
+1.000000        15  6.000000        41
+1.000000        18  6.000000        51
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  14.20271    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                        Variable:  Txt_Driver_Qualification_Code
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        2.359375    Sum Observations          151.000000
+Std Deviation               1.200095    Variance                    1.440228
+Skewness                    0.172595    Kurtosis                   -1.520021
+Uncorrected SS            447.000000    Corrected SS               90.734375
+Coeff Variation            50.864957    Std Error Mean              0.150012
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      2.359375  Std Deviation  1.200095
+Median    2.000000  Variance       1.440228
+Mode      1.000000  Range          3.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      1.000000
+1%          1.000000
+5%          1.000000
+10%         1.000000
+25% Q1      1.000000
+50% Median  2.000000
+75% Q3      3.500000
+90%         4.000000
+95%         4.000000
+99%         4.000000
+100% Max    4.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+1.000000         3  4.000000        49
+1.000000         6  4.000000        52
+1.000000         9  4.000000        56
+1.000000        10  4.000000        60
+1.000000        13  4.000000        61
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  15.72792    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                          Variable:  Txt_Incurred_Claims_Code
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        4.234375    Sum Observations          271.000000
+Std Deviation               2.753020    Variance                    7.579117
+Skewness                    0.185673    Kurtosis                   -1.297384
+Uncorrected SS           1625.000000    Corrected SS              477.484375
+Coeff Variation            65.015962    Std Error Mean              0.344127
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      4.234375  Std Deviation  2.753020
+Median    4.500000  Variance       7.579117
+Mode      1.000000  Range          8.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      1.000000
+1%          1.000000
+5%          1.000000
+10%         1.000000
+25% Q1      1.000000
+50% Median  4.500000
+75% Q3      6.000000
+90%         8.000000
+95%         9.000000
+99%         9.000000
+100% Max    9.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+1.000000         5  9.000000         6
+1.000000         7  9.000000         8
+1.000000        12  9.000000         9
+1.000000        13  9.000000        26
+1.000000        15  9.000000        27
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  12.30467    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                        Variable:  Boo_TPPD_Statutory_Cover_only
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        0.000000    Sum Observations            0.000000
+Std Deviation               0.000000    Variance                    0.000000
+Skewness                           .    Kurtosis                           .
+Uncorrected SS              0.000000    Corrected SS                0.000000
+Coeff Variation                    .    Std Error Mean              0.000000
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.000000  Std Deviation  0.000000
+Median    0.000000  Variance       0.000000
+Mode      0.000000  Range          0.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.000000
+1%          0.000000
+5%          0.000000
+10%         0.000000
+25% Q1      0.000000
+50% Median  0.000000
+75% Q3      0.000000
+90%         0.000000
+95%         0.000000
+99%         0.000000
+100% Max    0.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.000000         1  0.000000        60
+0.000000         2  0.000000        61
+0.000000         3  0.000000        62
+0.000000         4  0.000000        63
+0.000000         5  0.000000        64
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t         .    Pr > |t|         .
+                                    Sign           M         0    Pr >= |M|        .
+                                    Signed Rank    S         0    Pr >= |S|        .
+
+
+                                                The UNIVARIATE Procedure
+                                              Variable:  Txt_TAC_NOL_Code
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                       18.359375    Sum Observations         1175.000000
+Std Deviation              23.347864    Variance                  545.122768
+Skewness                    1.189664    Kurtosis                   -0.595389
+Uncorrected SS          55915.000000    Corrected SS            34342.734375
+Coeff Variation           127.171346    Std Error Mean              2.918483
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      18.359375  Std Deviation   23.347864
+Median     5.000000  Variance       545.122768
+Mode       5.000000  Range           54.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min       5.000000
+1%           5.000000
+5%           5.000000
+10%          5.000000
+25% Q1       5.000000
+50% Median   5.000000
+75% Q3      27.500000
+90%         59.000000
+95%         59.000000
+99%         59.000000
+100% Max    59.000000
+
+         Extreme Observations          
+
+      Lowest              Highest
+   Value       Obs      Value       Obs
+--------  --------  ---------  --------
+5.000000         1  59.000000        53
+5.000000         2  59.000000        55
+5.000000         3  59.000000        62
+5.000000         6  59.000000        63
+5.000000         7  59.000000        64
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  6.290725    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                              Variable:  Boo_OD_Total_Loss
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        0.109375    Sum Observations            7.000000
+Std Deviation               0.314576    Variance                    0.098958
+Skewness                    2.563611    Kurtosis                    4.718640
+Uncorrected SS              7.000000    Corrected SS                6.234375
+Coeff Variation           287.612740    Std Error Mean              0.039322
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.109375  Std Deviation  0.314576
+Median    0.000000  Variance       0.098958
+Mode      0.000000  Range          1.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.000000
+1%          0.000000
+5%          0.000000
+10%         0.000000
+25% Q1      0.000000
+50% Median  0.000000
+75% Q3      0.000000
+90%         1.000000
+95%         1.000000
+99%         1.000000
+100% Max    1.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.000000         2  1.000000        10
+0.000000         3  1.000000        17
+0.000000         4  1.000000        33
+0.000000         5  1.000000        50
+0.000000         6  1.000000        58
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  2.781518    Pr > |t|    0.0071
+                                    Sign           M       3.5    Pr >= |M|   0.0156
+                                    Signed Rank    S        14    Pr >= |S|   0.0156
+
+
+                                                The UNIVARIATE Procedure
+                                                Variable:  Boo_AntiTheft
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        0.218750    Sum Observations           14.000000
+Std Deviation               0.416667    Variance                    0.173611
+Skewness                    1.393548    Kurtosis                   -0.060920
+Uncorrected SS             14.000000    Corrected SS               10.937500
+Coeff Variation           190.476190    Std Error Mean              0.052083
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.218750  Std Deviation  0.416667
+Median    0.000000  Variance       0.173611
+Mode      0.000000  Range          1.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.000000
+1%          0.000000
+5%          0.000000
+10%         0.000000
+25% Q1      0.000000
+50% Median  0.000000
+75% Q3      0.000000
+90%         1.000000
+95%         1.000000
+99%         1.000000
+100% Max    1.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.000000         1  1.000000        52
+0.000000         3  1.000000        57
+0.000000         4  1.000000        60
+0.000000         5  1.000000        61
+0.000000         6  1.000000        62
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t       4.2    Pr > |t|    <.0001
+                                    Sign           M         7    Pr >= |M|   0.0001
+                                    Signed Rank    S      52.5    Pr >= |S|   0.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  Boo_NCB
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                        0.250000    Sum Observations           16.000000
+Std Deviation               0.436436    Variance                    0.190476
+Skewness                    1.182600    Kurtosis                   -0.621893
+Uncorrected SS             16.000000    Corrected SS               12.000000
+Coeff Variation           174.574312    Std Error Mean              0.054554
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.250000  Std Deviation  0.436436
+Median    0.000000  Variance       0.190476
+Mode      0.000000  Range          1.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.000000
+1%          0.000000
+5%          0.000000
+10%         0.000000
+25% Q1      0.000000
+50% Median  0.000000
+75% Q3      0.500000
+90%         1.000000
+95%         1.000000
+99%         1.000000
+100% Max    1.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.000000         1  1.000000        49
+0.000000         2  1.000000        55
+0.000000         3  1.000000        59
+0.000000         4  1.000000        62
+0.000000         5  1.000000        64
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  4.582576    Pr > |t|    <.0001
+                                    Sign           M         8    Pr >= |M|   <.0001
+                                    Signed Rank    S        68    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                             Variable:  Num_Net_OD_Premium
+
+                                                        Moments
+
+N                                 64    Sum Weights                       64
+Mean                     6951.281250    Sum Observations       444882.000000
+Std Deviation            6972.155355    Variance              48610950.300595
+Skewness                    1.370148    Kurtosis                    1.127930
+Uncorrected SS        6154989774.000000    Corrected SS          3062489868.937500
+Coeff Variation           100.300291    Std Error Mean            871.519419
+
+              Basic Statistical Measures              
+
+Location                Variability                   
+--------  ------------  -------------  ---------------
+Mean       6951.281250  Std Deviation      6972.155355
+Median     4789.500000  Variance       48610950.300595
+Mode      25076.000000  Range             24927.000000
+
+Quantiles (Definition 5)
+
+Quantile        Estimate
+----------  ------------
+0% Min        149.000000
+1%            149.000000
+5%            240.000000
+10%           306.000000
+25% Q1       1737.500000
+50% Median   4789.500000
+75% Q3       8593.000000
+90%         19197.000000
+95%         25076.000000
+99%         25076.000000
+100% Max    25076.000000
+
+            Extreme Observations            
+
+       Lowest                Highest
+     Value       Obs         Value       Obs
+----------  --------  ------------  --------
+149.000000        12  20556.000000        36
+149.000000        58  25076.000000         6
+217.000000        50  25076.000000        11
+240.000000        14  25076.000000        51
+287.000000        40  25076.000000        57
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  7.976049    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+                                    Percentage distribution of categorical variables
+
+                                                   The FREQ Procedure
+
+Txt_Claim_Year    Frequency    Percent
+---------------------------------------
+2006-07                   1      1.56
+2009-10                   2      3.12
+2010-11                  22     34.38
+2011-12                  28     43.75
+2012-13                  11     17.19
+
+Txt_Policy_Year    Frequency    Percent
+----------------------------------------
+2005-06                    1      1.56
+2009-10                    6      9.38
+2010-11                   40     62.50
+2011-12                   17     26.56
+
+Txt_Location_RTA    Frequency    Percent
+-----------------------------------------
+AHMEDABAD                   1      1.56
+AHMEDNAGAR                  1      1.56
+AJMER                       1      1.56
+ALAPPUZHA                   1      1.56
+ALIGARH                     1      1.56
+AMRAVATI                    2      3.12
+BANGALORE                   1      1.56
+BHARUCH                     1      1.56
+CHANDIGARH                  1      1.56
+CHENNAI                     1      1.56
+COIMBATORE                  1      1.56
+DELHI                       5      7.81
+DELHI SOUTH WEST            1      1.56
+ERNAKULAM                   1      1.56
+GWALIOR                     1      1.56
+HAMIRPUR                    1      1.56
+JABALPUR                    2      3.12
+JAIPUR                      2      3.12
+KOLHAPUR                    2      3.12
+KOLKATA                     1      1.56
+LUCKNOW                     1      1.56
+LUDHIANA                    2      3.12
+MAHASAMUND                  1      1.56
+MEERUT                      1      1.56
+MOTIHARI                    1      1.56
+MUMBAI                      3      4.69
+MYSORE                      1      1.56
+NEAR WESTEND HOT            1      1.56
+NELLORE                     1      1.56
+NEW DELHI                   4      6.25
+PUNE                        3      4.69
+PUNJAB-BARNALA              1      1.56
+RAIPUR                      1      1.56
+RAJKOT                      1      1.56
+SASARAM                     1      1.56
+SURENDRANAGAR               2      3.12
+Srirangam                   1      1.56
+THANE                       4      6.25
+TRIVANDRUM                  1      1.56
+TUTICORIN                   1      1.56
+VADODARA                    1      1.56
+VAKARKAR NAGER D            1      1.56
+WEST DELHI                  1      1.56
+West Dinajpur               1      1.56
+
+Txt_Colour_Vehicle    Frequency    Percent
+-------------------------------------------
+BEIGE                         1      1.56
+BLACK                         2      3.12
+BROWN                         1      1.56
+OTHER COLOR                  56     87.50
+PLATINUM ME                   3      4.69
+WHITE                         1      1.56
+
+Txt_Place_Accident    Frequency    Percent
+-------------------------------------------
+AHMEDNAGAR                    1      1.56
+AJMER                         1      1.56
+ALAPPUZHA                     1      1.56
+ALIGARH                       1      1.56
+AMRAVATI                      2      3.12
+AVISHKARJ APARTM              1      1.56
+BALAGHAT                      1      1.56
+BHARUCH                       1      1.56
+BULANDSHAHAR                  1      1.56
+CHANDIGARH                    1      1.56
+COIMBATORE                    1      1.56
+DELHI                         4      6.25
+DELHI SOUTH WEST              1      1.56
+ERNAKULAM                     1      1.56
+GWALIOR                       1      1.56
+HAMIRPUR                      1      1.56
+HOTGI                         1      1.56
+JABALPUR                      2      3.12
+JAIPUR                        2      3.12
+KADAKKAVUR                    1      1.56
+KETKA NEAR BANI               1      1.56
+Kolhapur                      1      1.56
+LUDHIANA                      1      1.56
+MAHASAMUND                    1      1.56
+MEERUT                        1      1.56
+MOTIHARI                      1      1.56
+MUMBAI                        5      7.81
+MYSORE                        1      1.56
+NEAR DHARAMAPURI              1      1.56
+NEAR WESTEND HOT              1      1.56
+NELLORE                       1      1.56
+NEW DELHI                     3      4.69
+PERUVALANALLUR                1      1.56
+PUNE                          3      4.69
+PUNJAB-BARNALA                1      1.56
+RAIPUR                        1      1.56
+RAJKOT                        1      1.56
+RAJPURA                       1      1.56
+SAKAHABAD                     1      1.56
+SANAND                        1      1.56
+SASARAM                       1      1.56
+SURENDRANAGAR                 2      3.12
+THANE                         2      3.12
+TUTICORIN                     1      1.56
+VADODARA                      1      1.56
+VAKARKAR NAGER D              1      1.56
+WEST DELHI                    1      1.56
+West Dinajpur                 1      1.56
+
+DRV_CLAIM_STATUS    Frequency    Percent
+-----------------------------------------
+0                          42     65.62
+1                          22     34.38
+                                    Percentage distribution of categorical variables
+
+                    The CORR Procedure
+          23 Variables:    Uniquekey   Boo_Endorsement   Txt_Policy_Code   Txt_Class_Code   Txt_Zone_Code   Num_Vehicle_Age   Txt_CC_PCC_GVW_Code   Num_IDV   Txt_Permit_Code   Txt_Nature_Goods_Code   Txt_Road_Type_Code   Txt_Vehicle_Driven_By_Code   Txt_Driver_Exp_Code   Txt_Claims_History_Code   Txt_Driver_Qualification_Code   Txt_Incurred_Claims_Code   Boo_TPPD_Statutory_Cover_only   Txt_TAC_NOL_Code   Boo_OD_Total_Loss   Boo_AntiTheft   Boo_NCB   Num_Net_OD_Premium   target
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+Uniquekey                            64   56041.48438   29813.87574   3586655.00000   2243.00000    99416.00000
+Boo_Endorsement                      64       0.31250       0.46718        20.00000      0.00000        1.00000
+Txt_Policy_Code                      64       2.00000       0.00000       128.00000      2.00000        2.00000
+Txt_Class_Code                       64      12.87500       2.89773       824.00000     11.00000       22.00000
+Txt_Zone_Code                        64      36.14062       1.29550      2313.00000     35.00000       40.00000
+Num_Vehicle_Age                      64       2.37500       2.79171       152.00000      0.00000       12.00000
+Txt_CC_PCC_GVW_Code                  64      51.42188       3.74507      3291.00000     47.00000       63.00000
+Num_IDV                              64  405483.14062  461737.80746  25950921.00000  16000.00000  2160000.00000
+Txt_Permit_Code                      64       1.53125       1.02305        98.00000      1.00000        5.00000
+Txt_Nature_Goods_Code                64       1.87500       0.33333       120.00000      1.00000        2.00000
+Txt_Road_Type_Code                   64       3.64062       1.07448       233.00000      1.00000        5.00000
+Txt_Vehicle_Driven_By_Code           64       1.57812       0.49776       101.00000      1.00000        2.00000
+Txt_Driver_Exp_Code                  64       3.76562       2.19481       241.00000      1.00000        6.00000
+Txt_Claims_History_Code              64       2.79688       1.57540       179.00000      1.00000        6.00000
+Txt_Driver_Qualification_Code        64       2.35938       1.20010       151.00000      1.00000        4.00000
+Txt_Incurred_Claims_Code             64       4.23438       2.75302       271.00000      1.00000        9.00000
+Boo_TPPD_Statutory_Cover_only        64       0.00000       0.00000         0.00000      0.00000        0.00000
+Txt_TAC_NOL_Code                     64      18.35938      23.34786      1175.00000      5.00000       59.00000
+Boo_OD_Total_Loss                    64       0.10938       0.31458         7.00000      0.00000        1.00000
+Boo_AntiTheft                        64       0.21875       0.41667        14.00000      0.00000        1.00000
+Boo_NCB                              64       0.25000       0.43644        16.00000      0.00000        1.00000
+Num_Net_OD_Premium                   64    6951.28125    6972.15536    444882.00000    149.00000    25076.00000
+target                               64       0.34375       0.47871        22.00000      0.00000        1.00000
+   Pearson Correlation Coefficients, N = 64
+            Uniquekey  Boo_Endorsement  Txt_Policy_Code  Txt_Class_Code  Txt_Zone_Code  Num_Vehicle_Age  Txt_CC_PCC_GVW_Code   Num_IDV  Txt_Permit_Code  Txt_Nature_Goods_Code  Txt_Road_Type_Code  Txt_Vehicle_Driven_By_Code  Txt_Driver_Exp_Code  Txt_Claims_History_Code  Txt_Driver_Qualification_Code  Txt_Incurred_Claims_Code  Boo_TPPD_Statutory_Cover_only  Txt_TAC_NOL_Code  Boo_OD_Total_Loss  Boo_AntiTheft   Boo_NCB  Num_Net_OD_Premium    target
+--------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------
+Uniquekey   1.00000   0.24529         .   0.35437   0.32352  -0.02084   0.18935  -0.12469   0.12412  -0.13718   0.38456   0.49247  -0.31326   0.09378   0.05883   0.15970         .  -0.50745   0.12393   0.22675  -0.30281   0.05538  -0.44223
+Boo_Endorsement   0.24529   1.00000         .  -0.11139   0.08360  -0.10345   0.09583  -0.20067  -0.12039   0.15289   0.38538   0.16638  -0.14416   0.10918   0.24950   0.25069         .  -0.23165  -0.12826   0.78486   0.00000   0.01914  -0.20405
+Txt_Policy_Code         .         .         .         .         .         .         .         .         .         .         .         .         .         .         .         .         .         .         .         .         .         .         .
+Txt_Class_Code   0.35437  -0.11139         .   1.00000   0.67705  -0.08045   0.37938  -0.19991   0.35473  -0.60803   0.14338   0.29300   0.21495  -0.01608   0.25960  -0.10769         .  -0.17341   0.08489   0.02301  -0.01255  -0.31147  -0.08296
+Txt_Zone_Code   0.32352   0.08360         .   0.67705   1.00000  -0.02359   0.76949  -0.06300   0.48168  -0.39973   0.05969   0.31499   0.14575  -0.05578   0.16096   0.05737         .  -0.26146  -0.07729   0.11854   0.04913  -0.10424  -0.07918
+Num_Vehicle_Age  -0.02084  -0.10345         .  -0.08045  -0.02359   1.00000   0.10457  -0.21317  -0.15423  -0.03411   0.01389  -0.04426  -0.09682  -0.23865   0.05389  -0.13347         .   0.10383   0.04293  -0.00341   0.10422  -0.01941   0.22270
+Txt_CC_PCC_GVW_Code   0.18935   0.09583         .   0.37938   0.76949   0.10457   1.00000   0.26601   0.37144  -0.23682   0.08561   0.37798   0.10491  -0.11169   0.18470  -0.00974         .  -0.10632  -0.34967   0.17388   0.06070   0.19763  -0.09103
+Num_IDV   -0.12469  -0.20067         .  -0.19991  -0.06300  -0.21317   0.26601   1.00000   0.16241   0.06652  -0.03148   0.21078  -0.02800  -0.00501  -0.10718  -0.06035         .   0.12108  -0.21683  -0.16904  -0.08112   0.54509  -0.17145
+Txt_Permit_Code   0.12412  -0.12039         .   0.35473   0.48168  -0.15423   0.37144   0.16241   1.00000  -0.22109  -0.30008   0.22891   0.10582  -0.06001   0.08767   0.19179         .   0.05700  -0.03545  -0.01629   0.15998   0.00021   0.17218
+Txt_Nature_Goods_Code  -0.13718   0.15289         .  -0.60803  -0.39973  -0.03411  -0.23682   0.06652  -0.22109   1.00000  -0.21605  -0.32287  -0.38782   0.22292  -0.40175   0.29189         .   0.10784   0.13245   0.08571   0.00000   0.03314   0.07460
+Txt_Road_Type_Code   0.38456   0.38538         .   0.14338   0.05969   0.01389   0.08561  -0.03148  -0.30008  -0.21605   1.00000   0.54302  -0.16417  -0.14696   0.28639  -0.08913         .  -0.24406  -0.16363   0.56838  -0.07616   0.25844  -0.28063
+Txt_Vehicle_Driven_By_Code   0.49247   0.16638         .   0.29300   0.31499  -0.04426   0.37798   0.21078   0.22891  -0.32287   0.54302   1.00000  -0.22270  -0.23246   0.17811  -0.00778         .  -0.30635  -0.30886   0.45202  -0.09133   0.20493  -0.31433
+Txt_Driver_Exp_Code  -0.31326  -0.14416         .   0.21495   0.14575  -0.09682   0.10491  -0.02800   0.10582  -0.38782  -0.16417  -0.22270   1.00000  -0.01399   0.40009  -0.16940         .   0.20425  -0.03125  -0.18604  -0.03728  -0.25218   0.09300
+Txt_Claims_History_Code   0.09378   0.10918         .  -0.01608  -0.05578  -0.23865  -0.11169  -0.00501  -0.06001   0.22292  -0.14696  -0.23246  -0.01399   1.00000  -0.03634   0.34785         .  -0.03380   0.20569   0.02040  -0.66372   0.00006  -0.17956
+Txt_Driver_Qualification_Code   0.05883   0.24950         .   0.25960   0.16096   0.05389   0.18470  -0.10718   0.08767  -0.40175   0.28639   0.17811   0.40009  -0.03634   1.00000  -0.17964         .   0.10635  -0.23191   0.31644   0.09849   0.02930   0.11311
+Txt_Incurred_Claims_Code   0.15970   0.25069         .  -0.10769   0.05737  -0.13347  -0.00974  -0.06035   0.19179   0.29189  -0.08913  -0.00778  -0.16940   0.34785  -0.17964   1.00000         .  -0.18950   0.17154   0.27286  -0.22128   0.03164   0.03425
+Boo_TPPD_Statutory_Cover_only         .         .         .         .         .         .         .         .         .         .         .         .         .         .         .         .         .         .         .         .         .         .         .
+Txt_TAC_NOL_Code  -0.50745  -0.23165         .  -0.17341  -0.26146   0.10383  -0.10632   0.12108   0.05700   0.10784  -0.24406  -0.30635   0.20425  -0.03380   0.10635  -0.18950         .   1.00000  -0.10485  -0.12895   0.15772   0.01028   0.56678
+Boo_OD_Total_Loss   0.12393  -0.12826         .   0.08489  -0.07729   0.04293  -0.34967  -0.21683  -0.03545   0.13245  -0.16363  -0.30886  -0.03125   0.20569  -0.23191   0.17154         .  -0.10485   1.00000  -0.06433  -0.08671  -0.23666  -0.04282
+Boo_AntiTheft   0.22675   0.78486         .   0.02301   0.11854  -0.00341   0.17388  -0.16904  -0.01629   0.08571   0.56838   0.45202  -0.18604   0.02040   0.31644   0.27286         .  -0.12895  -0.06433   1.00000   0.04364   0.11326  -0.06466
+Boo_NCB   -0.30281   0.00000         .  -0.01255   0.04913   0.10422   0.06070  -0.08112   0.15998   0.00000  -0.07616  -0.09133  -0.03728  -0.66372   0.09849  -0.22128         .   0.15772  -0.08671   0.04364   1.00000  -0.01385   0.34188
+Num_Net_OD_Premium   0.05538   0.01914         .  -0.31147  -0.10424  -0.01941   0.19763   0.54509   0.00021   0.03314   0.25844   0.20493  -0.25218   0.00006   0.02930   0.03164         .   0.01028  -0.23666   0.11326  -0.01385   1.00000  -0.14835
+target    -0.44223  -0.20405         .  -0.08296  -0.07918   0.22270  -0.09103  -0.17145   0.17218   0.07460  -0.28063  -0.31433   0.09300  -0.17956   0.11311   0.03425         .   0.56678  -0.04282  -0.06466   0.34188  -0.14835   1.00000
+                                    Percentage distribution of categorical variables
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.T1         
+Response Variable          target          
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        64
+Number of Observations Used        64
+
+            Response Profile            
+   Probability modeled is target='1'    
+
+Ordered Value  target    Total Frequency
+-------------  --------  ---------------
+            1  0                      42
+            2  1                      22
+
+                                                                                                                                                                                                                                                                                   Class Level Information                                                                                                                                                                                                                                                                                   
+
+                                                                                                                                                                                                                                                                                                        Design Variables
+Class                  Value                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
+---------------------  ----------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------
+Txt_Policy_Year        2005-06            1         0         0                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              
+                       2009-10            0         1         0                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              
+                       2010-11            0         0         1                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              
+                       2011-12           -1        -1        -1                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              
+Date_Claim_Intimation  01-01-2011         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       01-06-2010         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       03-01-2011         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       03-01-2012         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       03-03-2010         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       03-03-2011         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       03-09-2011         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       04-04-2011         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       04-08-2010         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       04-10-2011         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       05-04-2011         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       07-03-2011         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       08-04-2011         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       09-04-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       09-05-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       09-07-2010         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       09-10-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       11-04-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       11-10-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       12-04-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       13-01-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       14-12-2010         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       15-04-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       15-05-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       16-09-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       16-10-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       17-02-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       17-02-2012         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       17-06-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       17-12-2010         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       21-01-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       21-09-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       21-10-2010         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       22-03-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       22-06-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       22-09-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       22-10-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       23-04-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       24-02-2012         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       24-03-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       24-08-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0
+                       24-10-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0
+                       26-03-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0
+                       26-04-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0
+                       26-09-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0
+                       26-11-2010         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0
+                       27-03-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0
+                       27-06-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0
+                       28-03-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0
+                       29-03-2006         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0
+                       29-10-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0
+                       30-03-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0
+                       30-04-2011         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0
+                       30-06-2009         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1
+                       31-12-2010        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1        -1
+
+      Model Convergence Status      
+
+WARNING: The model did not converge.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC         166.247
+-2 Log L     16.247
+SC          328.163
+
+                                 Analysis of Maximum Likelihood Estimates                                 
+
+Parameter                                        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+-----------------------------  ----------  --------  --------  --------------  ---------------  ----------
+Intercept                                         1    0.9077        967.4110           0.0000      0.9993
+Txt_Policy_Year                2005-06            1    0.2136        602.9470           0.0000      0.9997
+Txt_Policy_Year                2009-10            1    0.1556        349.8405           0.0000      0.9996
+Txt_Policy_Year                2010-11            1   -0.2420        249.4143           0.0000      0.9992
+Boo_Endorsement                                   1   -2.8648        357.9225           0.0001      0.9936
+Txt_Class_Code                                    1   -0.3718         57.5779           0.0000      0.9948
+Txt_Zone_Code                                     1    0.0294         65.0743           0.0000      0.9996
+Num_IDV                                           1   -0.0000          0.0003           0.0000      0.9946
+Txt_CC_PCC_GVW_Code                               1    0.2127         32.6374           0.0000      0.9948
+Txt_Permit_Code                                   1   -0.1679        118.2120           0.0000      0.9989
+Txt_Nature_Goods_Code                             1   -1.3503        326.9606           0.0000      0.9967
+Txt_Road_Type_Code                                1   -1.2058        106.6832           0.0001      0.9910
+Txt_Vehicle_Driven_By_Code                        1   -0.2994        138.0012           0.0000      0.9983
+Txt_Driver_Exp_Code                               1   -0.0865         23.9336           0.0000      0.9971
+Txt_Driver_Qualification_Code                     1    0.1595         73.5371           0.0000      0.9983
+Txt_Incurred_Claims_Code                          1    0.0763         51.2172           0.0000      0.9988
+Boo_TPPD_Statutory_Cover_only                     1    0.0000       1000.0000           0.0000      1.0000
+Date_Claim_Intimation          01-01-2011         1   -4.1490        343.3952           0.0001      0.9904
+Date_Claim_Intimation          01-06-2010         1    5.7451        470.4353           0.0001      0.9903
+Date_Claim_Intimation          03-01-2011         1   -1.6811        373.2128           0.0000      0.9964
+Date_Claim_Intimation          03-01-2012         1   -1.0661        432.6088           0.0000      0.9980
+Date_Claim_Intimation          03-03-2010         1   -1.6413        310.4141           0.0000      0.9958
+Date_Claim_Intimation          03-03-2011         1    2.2193        555.3586           0.0000      0.9968
+Date_Claim_Intimation          03-09-2011         1    0.9351        288.5119           0.0000      0.9974
+Date_Claim_Intimation          04-04-2011         1    1.6083        483.4566           0.0000      0.9973
+Date_Claim_Intimation          04-08-2010         1    1.8111        557.0028           0.0000      0.9974
+Date_Claim_Intimation          04-10-2011         1    0.3032        204.1514           0.0000      0.9988
+Date_Claim_Intimation          05-04-2011         1   -1.6134        286.1904           0.0000      0.9955
+Date_Claim_Intimation          07-03-2011         1   -0.4916        273.2756           0.0000      0.9986
+Date_Claim_Intimation          08-04-2011         1    2.3937        404.7620           0.0000      0.9953
+Date_Claim_Intimation          09-04-2011         1   -0.7552        404.2512           0.0000      0.9985
+Date_Claim_Intimation          09-05-2011         1    0.6017        239.8643           0.0000      0.9980
+Date_Claim_Intimation          09-07-2010         1   -1.0863        388.4602           0.0000      0.9978
+Date_Claim_Intimation          09-10-2011         1   -1.1088        520.6949           0.0000      0.9983
+Date_Claim_Intimation          11-04-2011         1    1.6354        520.4491           0.0000      0.9975
+Date_Claim_Intimation          11-10-2011         1   -0.4532        383.3253           0.0000      0.9991
+Date_Claim_Intimation          12-04-2011         1   -0.2709        282.4619           0.0000      0.9992
+Date_Claim_Intimation          13-01-2011         1    1.2122        495.2169           0.0000      0.9980
+Date_Claim_Intimation          14-12-2010         1   -1.1109        376.4529           0.0000      0.9976
+Date_Claim_Intimation          15-04-2011         1   -0.3998        393.7035           0.0000      0.9992
+Date_Claim_Intimation          15-05-2011         1    0.7365        237.7762           0.0000      0.9975
+Date_Claim_Intimation          16-09-2011         1    0.3049        205.2789           0.0000      0.9988
+Date_Claim_Intimation          16-10-2011         1    1.1114        363.2871           0.0000      0.9976
+Date_Claim_Intimation          17-02-2011         1   -2.9508        326.5373           0.0001      0.9928
+Date_Claim_Intimation          17-02-2012         1   -2.4941        443.1910           0.0000      0.9955
+Date_Claim_Intimation          17-06-2011         1    0.6846        248.3604           0.0000      0.9978
+Date_Claim_Intimation          17-12-2010         1   -1.6994        575.0813           0.0000      0.9976
+Date_Claim_Intimation          21-01-2011         1   -0.7824        337.7352           0.0000      0.9982
+Date_Claim_Intimation          21-09-2011         1    1.6260        264.4213           0.0000      0.9951
+Date_Claim_Intimation          21-10-2010         1    2.5223        282.2074           0.0001      0.9929
+Date_Claim_Intimation          22-03-2011         1   -1.9055        218.9037           0.0001      0.9931
+Date_Claim_Intimation          22-06-2011         1    0.5147        248.6164           0.0000      0.9983
+Date_Claim_Intimation          22-09-2011         1    0.8182        258.7484           0.0000      0.9975
+Date_Claim_Intimation          22-10-2011         1    1.6535        276.7309           0.0000      0.9952
+Date_Claim_Intimation          23-04-2011         1    2.8816        464.8007           0.0000      0.9951
+Date_Claim_Intimation          24-02-2012         1    0.1391        279.3688           0.0000      0.9996
+Date_Claim_Intimation          24-03-2011         1    0.2020        419.9836           0.0000      0.9996
+Date_Claim_Intimation          24-08-2011         1    6.4883        406.2480           0.0003      0.9873
+Date_Claim_Intimation          24-10-2011         1   -3.3417        271.0899           0.0002      0.9902
+Date_Claim_Intimation          26-03-2011         1    0.6623        216.8505           0.0000      0.9976
+Date_Claim_Intimation          26-04-2011         1   -2.2677        247.4161           0.0001      0.9927
+Date_Claim_Intimation          26-09-2011         1    0.8781        145.3137           0.0000      0.9952
+Date_Claim_Intimation          26-11-2010         1   -1.7645        428.7528           0.0000      0.9967
+Date_Claim_Intimation          27-03-2011         1   -2.1066        438.2902           0.0000      0.9962
+Date_Claim_Intimation          27-06-2011         1    0.8337        183.2617           0.0000      0.9964
+Date_Claim_Intimation          28-03-2011         1    2.6233        420.5605           0.0000      0.9950
+Date_Claim_Intimation          29-03-2006         1    0.4224        780.7187           0.0000      0.9996
+Date_Claim_Intimation          29-10-2011         1   -0.0105        279.5087           0.0000      1.0000
+Date_Claim_Intimation          30-03-2011         1   -0.8531        337.1713           0.0000      0.9980
+Date_Claim_Intimation          30-04-2011         1   -3.4559        242.2010           0.0002      0.9886
+Date_Claim_Intimation          30-06-2009         1   -2.4509        419.3469           0.0000      0.9953
+Txt_TAC_NOL_Code                                  1    0.0016          2.7417           0.0000      0.9995
+Boo_OD_Total_Loss                                 1   -0.6701        438.3075           0.0000      0.9988
+Boo_AntiTheft                                     1    1.2410        534.0847           0.0000      0.9981
+Boo_NCB                                           1    0.6904        312.7329           0.0000      0.9982
+
+Hosmer and Lemeshow Goodness-of-Fit Test
+
+Chi-Square        DF  Pr > ChiSq
+----------  --------  ----------
+    7.7224         8      0.4610
+
+                                   Odds Ratio Estimates                                   
+
+                                                                95% Wald Confidence Limits
+Effect                                          Point Estimate                            
+----------------------------------------------  --------------  ------------  ------------
+Txt_Policy_Year 2005-06 vs 2011-12                       1.406        <0.001             .
+Txt_Policy_Year 2009-10 vs 2011-12                       1.327        <0.001             .
+Txt_Policy_Year 2010-11 vs 2011-12                       0.892        <0.001      >999.999
+Date_Claim_Intimation 01-01-2011 vs 31-12-2010           0.083        <0.001             .
+Date_Claim_Intimation 01-06-2010 vs 31-12-2010        >999.999        <0.001             .
+Date_Claim_Intimation 03-01-2011 vs 31-12-2010           0.976        <0.001      >999.999
+Date_Claim_Intimation 03-01-2012 vs 31-12-2010           1.806        <0.001             .
+Date_Claim_Intimation 03-03-2010 vs 31-12-2010           1.016        <0.001      >999.999
+Date_Claim_Intimation 03-03-2011 vs 31-12-2010          48.256        <0.001             .
+Date_Claim_Intimation 03-09-2011 vs 31-12-2010          13.361        <0.001             .
+Date_Claim_Intimation 04-04-2011 vs 31-12-2010          26.195        <0.001             .
+Date_Claim_Intimation 04-08-2010 vs 31-12-2010          32.083        <0.001             .
+Date_Claim_Intimation 04-10-2011 vs 31-12-2010           7.103        <0.001             .
+Date_Claim_Intimation 05-04-2011 vs 31-12-2010           1.045        <0.001             .
+Date_Claim_Intimation 07-03-2011 vs 31-12-2010           3.208        <0.001      >999.999
+Date_Claim_Intimation 08-04-2011 vs 31-12-2010          57.451        <0.001             .
+Date_Claim_Intimation 09-04-2011 vs 31-12-2010           2.465        <0.001             .
+Date_Claim_Intimation 09-05-2011 vs 31-12-2010           9.572        <0.001             .
+Date_Claim_Intimation 09-07-2010 vs 31-12-2010           1.770        <0.001             .
+Date_Claim_Intimation 09-10-2011 vs 31-12-2010           1.730        <0.001             .
+Date_Claim_Intimation 11-04-2011 vs 31-12-2010          26.914        <0.001             .
+Date_Claim_Intimation 11-10-2011 vs 31-12-2010           3.333        <0.001             .
+Date_Claim_Intimation 12-04-2011 vs 31-12-2010           4.000        <0.001             .
+Date_Claim_Intimation 13-01-2011 vs 31-12-2010          17.627        <0.001             .
+Date_Claim_Intimation 14-12-2010 vs 31-12-2010           1.727        <0.001             .
+Date_Claim_Intimation 15-04-2011 vs 31-12-2010           3.516        <0.001             .
+Date_Claim_Intimation 15-05-2011 vs 31-12-2010          10.954        <0.001             .
+Date_Claim_Intimation 16-09-2011 vs 31-12-2010           7.114        <0.001      >999.999
+Date_Claim_Intimation 16-10-2011 vs 31-12-2010          15.936        <0.001             .
+Date_Claim_Intimation 17-02-2011 vs 31-12-2010           0.274        <0.001             .
+Date_Claim_Intimation 17-02-2012 vs 31-12-2010           0.433        <0.001             .
+Date_Claim_Intimation 17-06-2011 vs 31-12-2010          10.400        <0.001             .
+Date_Claim_Intimation 17-12-2010 vs 31-12-2010           0.959        <0.001             .
+Date_Claim_Intimation 21-01-2011 vs 31-12-2010           2.398        <0.001             .
+Date_Claim_Intimation 21-09-2011 vs 31-12-2010          26.660        <0.001             .
+Date_Claim_Intimation 21-10-2010 vs 31-12-2010          65.335        <0.001             .
+Date_Claim_Intimation 22-03-2011 vs 31-12-2010           0.780        <0.001             .
+Date_Claim_Intimation 22-06-2011 vs 31-12-2010           8.775        <0.001             .
+Date_Claim_Intimation 22-09-2011 vs 31-12-2010          11.886        <0.001             .
+Date_Claim_Intimation 22-10-2011 vs 31-12-2010          27.405        <0.001             .
+Date_Claim_Intimation 23-04-2011 vs 31-12-2010          93.580        <0.001             .
+Date_Claim_Intimation 24-02-2012 vs 31-12-2010           6.028        <0.001             .
+Date_Claim_Intimation 24-03-2011 vs 31-12-2010           6.419        <0.001             .
+Date_Claim_Intimation 24-08-2011 vs 31-12-2010        >999.999        <0.001             .
+Date_Claim_Intimation 24-10-2011 vs 31-12-2010           0.186        <0.001             .
+Date_Claim_Intimation 26-03-2011 vs 31-12-2010          10.171        <0.001      >999.999
+Date_Claim_Intimation 26-04-2011 vs 31-12-2010           0.543        <0.001             .
+Date_Claim_Intimation 26-09-2011 vs 31-12-2010          12.620        <0.001      >999.999
+Date_Claim_Intimation 26-11-2010 vs 31-12-2010           0.898        <0.001             .
+Date_Claim_Intimation 27-03-2011 vs 31-12-2010           0.638        <0.001             .
+Date_Claim_Intimation 27-06-2011 vs 31-12-2010          12.072        <0.001             .
+Date_Claim_Intimation 28-03-2011 vs 31-12-2010          72.278        <0.001             .
+Date_Claim_Intimation 29-03-2006 vs 31-12-2010           8.001        <0.001             .
+Date_Claim_Intimation 29-10-2011 vs 31-12-2010           5.190        <0.001             .
+Date_Claim_Intimation 30-03-2011 vs 31-12-2010           2.235        <0.001      >999.999
+Date_Claim_Intimation 30-04-2011 vs 31-12-2010           0.166        <0.001             .
+Date_Claim_Intimation 30-06-2009 vs 31-12-2010           0.452        <0.001             .
+Boo_Endorsement                                          0.057        <0.001      >999.999
+Txt_Class_Code                                           0.689        <0.001      >999.999
+Txt_Zone_Code                                            1.030        <0.001      >999.999
+Num_IDV                                                  1.000         0.999         1.001
+Txt_CC_PCC_GVW_Code                                      1.237        <0.001      >999.999
+Txt_Permit_Code                                          0.845        <0.001      >999.999
+Txt_Nature_Goods_Code                                    0.259        <0.001      >999.999
+Txt_Road_Type_Code                                       0.299        <0.001      >999.999
+Txt_Vehicle_Driven_By_Code                               0.741        <0.001      >999.999
+Txt_Driver_Exp_Code                                      0.917        <0.001      >999.999
+Txt_Driver_Qualification_Code                            1.173        <0.001      >999.999
+Txt_Incurred_Claims_Code                                 1.079        <0.001      >999.999
+Boo_TPPD_Statutory_Cover_only                            1.000        <0.001             .
+Txt_TAC_NOL_Code                                         1.002         0.005       215.992
+Boo_OD_Total_Loss                                        0.512        <0.001             .
+Boo_AntiTheft                                            3.459        <0.001             .
+Boo_NCB                                                  1.994        <0.001      >999.999
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant     100.0  Somers' D     1.000
+Percent Discordant       0.0  Gamma         1.000
+Percent Tied             0.0  Tau-a         0.458
+Pairs                    924  c             1.000
+
+                                    Percentage distribution of categorical variables
+
+
+               The PLM Procedure
+
+  Restored Item Store: hack_log
+
+                                    Percentage distribution of categorical variables
+
+
+  Obs  Uniquekey  DRV_CLAIM_STATUS
+-----  ---------  ----------------
+    1      44044                 0
+    2       8725                 0
+    3      65772                 0
+    4      37049                 0
+    5      65275                 0
+    6      94079                 1
+    7      37421                 0
+    8      84990                 0
+    9      62501                 0
+   10      35939                 0
+   11      28610                 0
+   12        258                 0
+   13      25987                 0
+   14      45853                 0
+   15        752                 0
+

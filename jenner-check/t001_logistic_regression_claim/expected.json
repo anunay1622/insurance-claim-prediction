@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-18T02:55:00Z",
+  "_captured_run_id": "r_7df82f8325ab4772a6889945ecf0c3ff",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote traindata (64 rows, 30 columns).",
+    "NOTE: PROC LOGISTIC data=t1",
+    "NOTE: OUTMODEL dataset model written.",
+    "NOTE: PROC PLM restore=hack_log",
+    "NOTE: PROC PRINT completed: 15 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

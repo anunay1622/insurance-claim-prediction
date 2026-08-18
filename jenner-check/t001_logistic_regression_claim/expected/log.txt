@@ -1,0 +1,93 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA traindata
+
+NOTE: Processing inline DATALINES (64 lines)
+
+NOTE: Read 64 rows from DATALINES.
+NOTE: Wrote traindata (64 rows, 30 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=trainData
+
+NOTE: PROC CONTENTS completed: 64 observations, 30 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: DATA tmp
+
+
+NOTE: Read 64 rows from traindata.
+NOTE: Wrote tmp (64 rows, 30 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC UNIVARIATE
+NOTE: DATA tmp2
+
+
+NOTE: Read 64 rows from tmp.
+NOTE: Wrote tmp2 (64 rows, 30 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC UNIVARIATE
+NOTE: DATA t1
+
+
+NOTE: Read 64 rows from tmp2.
+NOTE: Wrote t1 (64 rows, 30 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA t1
+
+
+NOTE: Read 64 rows from t1.
+NOTE: Wrote t1 (64 rows, 31 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC CORR data=t1
+
+NOTE: PROC LOGISTIC data=t1
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: Output dataset train_output written with 64 observations.
+NOTE: OUTMODEL dataset model written.
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+NOTE: DATA test
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote test (15 rows, 29 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PLM restore=hack_log
+
+NOTE: PROC PLM: loaded 4 fit statistic(s) from item store.
+NOTE: PROC PLM statement used.
+NOTE: DATA test_scored
+
+
+NOTE: Read 15 rows from test_scored.
+NOTE: Wrote test_scored (15 rows, 31 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA final
+
+
+NOTE: Read 15 rows from test_scored.
+NOTE: Wrote final (15 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=final
+
+NOTE: PROC PRINT completed: 15 observations printed, 2 variables
